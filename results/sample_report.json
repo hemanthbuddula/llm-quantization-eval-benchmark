@@ -1,0 +1,20 @@
+{
+  "hardware": "NVIDIA T4 (16 GB VRAM)",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "comparison": [
+    {
+      "precision": "fp16",
+      "peak_vram_gb": 6.42,
+      "avg_ttft_ms": 68.4,
+      "throughput_tokens_per_sec": 34.8,
+      "avg_entity_f1": 0.861
+    },
+    {
+      "precision": "4bit-nf4",
+      "peak_vram_gb": 2.38,
+      "avg_ttft_ms": 51.2,
+      "throughput_tokens_per_sec": 46.5,
+      "avg_entity_f1": 0.849
+    }
+  ]
+}

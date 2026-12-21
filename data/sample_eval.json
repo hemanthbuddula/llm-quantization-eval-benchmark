@@ -1,0 +1,22 @@
+[
+  {
+    "id": "pair-01",
+    "prompt": "Extract top 3 technical skills from: Senior NLP Engineer with 4 years in Python, PyTorch, and Neo4j Knowledge Graphs.",
+    "expected_keywords": ["python", "pytorch", "neo4j"]
+  },
+  {
+    "id": "pair-02",
+    "prompt": "Extract top 3 technical skills from: Cloud Security Architect experienced in Azure AI Foundry, KQL, and Microsoft Defender.",
+    "expected_keywords": ["azure ai foundry", "kql", "microsoft defender"]
+  },
+  {
+    "id": "pair-03",
+    "prompt": "Extract top 3 technical skills from: ML Infra Engineer deploying LLMs with vLLM, Docker, and Kubernetes on A100 GPUs.",
+    "expected_keywords": ["vllm", "docker", "kubernetes"]
+  },
+  {
+    "id": "pair-04",
+    "prompt": "Extract top 3 technical skills from: Backend Data Engineer building streaming pipelines with Apache Kafka, Redis, and FastAPI.",
+    "expected_keywords": ["apache kafka", "redis", "fastapi"]
+  }
+]
